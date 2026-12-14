@@ -6,6 +6,8 @@ node_modules/
 artifacts/
 screenshots/
 attachments/
+.vercel/
+.node_modules.lock
 .grok/*
 !.grok/app-env.json
 
