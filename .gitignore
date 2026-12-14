@@ -1,0 +1,11 @@
+node_modules/
+.project_id
+.github_repo
+.env
+.env.*
+artifacts/
+screenshots/
+attachments/
+.grok/*
+!.grok/app-env.json
+
